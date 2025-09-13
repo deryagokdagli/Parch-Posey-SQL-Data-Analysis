@@ -1,5 +1,5 @@
 [TR]
-# 📊 Parch & Posey SQL Analizleri
+# 📊 Parch & Posey SQL Analizleri (PostgreSQL)
 
 Bu repo, **Parch & Posey** şirketine ait örnek veri seti üzerinde yapılmış SQL sorgularını içerir.  
 Amaç; müşteri hesapları, siparişler, satış temsilcileri, bölgeler ve web etkinlikleri üzerine analizler yapmaktır.  
@@ -49,7 +49,7 @@ Amaç; müşteri hesapları, siparişler, satış temsilcileri, bölgeler ve web
 - Satış & müşteri davranışlarını verilerle anlamak  
 
 [EN]
-# 📊 Parch & Posey SQL Analysis
+# 📊 Parch & Posey SQL Analysis (PostgreSQL)
 
 This repository contains SQL queries built on the **Parch & Posey** sample dataset.  
 The goal is to analyze customer accounts, orders, sales representatives, regions, and web activities.  
